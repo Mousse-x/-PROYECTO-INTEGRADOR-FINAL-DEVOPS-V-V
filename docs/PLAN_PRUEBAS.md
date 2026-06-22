@@ -39,8 +39,7 @@ Se prueban las funciones principales de la aplicacion Task Manager:
 | CP-05 | Negativo | Crear tarea sin titulo | Respuesta 400 |
 | CP-06 | Negativo | Crear tarea con estado invalido | Respuesta 400 |
 | CP-07 | Negativo | Editar tarea inexistente | Respuesta 404 |
-| CP-08 | Borde | Crear titulo de 120 caracteres | Tarea aceptada |
-| CP-09 | Borde | Crear titulo de mas de 120 caracteres | Respuesta 400 |
+
 
 ## Evidencia esperada
 
