@@ -9,7 +9,7 @@ Se prueban las funciones principales de la aplicacion Task Manager:
 - Editar tareas.
 - Eliminar tareas.
 - Validar estados permitidos.
-- Validar errores de entrada.
+
 
 ## Tipos de pruebas
 
@@ -30,8 +30,8 @@ Se prueban las funciones principales de la aplicacion Task Manager:
 
 ## Casos de prueba
 
-| ID | Tipo | Caso | Resultado esperado |
-| --- | --- | --- | --- |
+| ID    | Tipo                   |  Caso                 | Resultado esperado           |
+| ---   |   ---       | ---                           | ---                          |
 | CP-01 | Funcional | Crear tarea con titulo valido | Respuesta 201 y tarea creada |
 | CP-02 | Funcional | Listar tareas | Respuesta 200 con arreglo de tareas |
 | CP-03 | Funcional | Editar tarea existente | Respuesta 200 con datos actualizados |
@@ -41,9 +41,7 @@ Se prueban las funciones principales de la aplicacion Task Manager:
 | CP-07 | Negativo | Editar tarea inexistente | Respuesta 404 |
 
 
-## Evidencia esperada
+## Ejecucion de pruebas
 
-- Captura de `npm test`.
-- Captura de la aplicacion funcionando en navegador.
-- Captura de comandos de instalacion y ejecucion.
-- Captura del pipeline CI en GitHub Actions si se usa repositorio remoto.
+- `npm test`.
+
