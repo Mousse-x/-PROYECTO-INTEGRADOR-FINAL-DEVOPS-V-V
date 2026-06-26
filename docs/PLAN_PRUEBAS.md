@@ -30,15 +30,15 @@ Se prueban las funciones principales de la aplicacion Task Manager:
 
 ## Casos de prueba
 
-| ID    | Tipo                   |  Caso                 | Resultado esperado           |
-| ---   |   ---       | ---                           | ---                          |
-| CP-01 | Funcional | Crear tarea con titulo valido | Respuesta 201 y tarea creada |
-| CP-02 | Funcional | Listar tareas | Respuesta 200 con arreglo de tareas |
-| CP-03 | Funcional | Editar tarea existente | Respuesta 200 con datos actualizados |
-| CP-04 | Funcional | Eliminar tarea existente | Respuesta 204 |
-| CP-05 | Negativo | Crear tarea sin titulo | Respuesta 400 |
-| CP-06 | Negativo | Crear tarea con estado invalido | Respuesta 400 |
-| CP-07 | Negativo | Editar tarea inexistente | Respuesta 404 |
+| ID    | Tipo      |  Caso                            | Resultado esperado                   |
+| ---   |   ---     | ---                              | ---                                  |
+| CP-01 | Funcional | Crear tarea con titulo valido    | Respuesta 201 y tarea creada         |
+| CP-02 | Funcional | Listar tareas                    | Respuesta 200 con arreglo de tareas  |
+| CP-03 | Funcional | Editar tarea existente           | Respuesta 200 con datos actualizados |
+| CP-04 | Funcional | Eliminar tarea existente         | Respuesta 204                        |
+| CP-05 | Negativo  | Crear tarea sin titulo           | Respuesta 400                        |
+| CP-06 | Negativo  | Crear tarea con estado invalido  | Respuesta 400                        |
+| CP-07 | Negativo  | Editar tarea inexistente         | Respuesta 404                        | 
 
 
 ## Ejecucion de pruebas
